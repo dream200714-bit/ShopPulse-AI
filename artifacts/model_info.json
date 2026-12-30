@@ -1,0 +1,24 @@
+{
+    "project_name": "ShopPulse AI",
+    "target_column": "purchase",
+    "best_model": "Logistic Regression",
+    "decision_threshold": 0.45000000000000007,
+    "input_features": [
+        "browse_duration_sec",
+        "pages_viewed",
+        "cart_additions",
+        "previous_purchases",
+        "product_category",
+        "traffic_source"
+    ],
+    "numeric_features": [
+        "browse_duration_sec",
+        "pages_viewed",
+        "cart_additions",
+        "previous_purchases"
+    ],
+    "categorical_features": [
+        "product_category",
+        "traffic_source"
+    ]
+}

@@ -1,0 +1,9 @@
+column,data_type,description,role
+session_id,Integer,Unique session identifier,Identifier only; exclude from model inputs
+browse_duration_sec,Float,Duration of browsing session in seconds,Predictor
+pages_viewed,Integer,Number of pages viewed in the session,Predictor
+cart_additions,Integer,Number of items added to cart,Predictor
+previous_purchases,Integer,Count of previous purchases,Predictor
+product_category,Categorical,Product category browsed,Predictor
+traffic_source,Categorical,Traffic/referral source for the session,Predictor
+purchase,Integer (0/1),"Whether the session resulted in a purchase (1=yes, 0=no)",Target
